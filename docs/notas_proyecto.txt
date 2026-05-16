@@ -1,0 +1,1 @@
+Proyecto OLTP y Data Warehouse basado en NorthWind. Incluye scripts, diagramas, README, proyecto DACPAC y archivo .dacpac.
